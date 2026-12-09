@@ -47,7 +47,7 @@
 		"prettier-plugin-tailwindcss": "^0.8.0",
 		"shadcn-svelte": "^1.4.2",
 		"svelte": "^5.57.1",
-		"svelte-check": "^4.7.5",
+		"svelte-check": "^4.7.9",
 		"svelte-sonner": "^1.1.1",
 		"sveltekit-superforms": "^3.0.0",
 		"tailwind-merge": "^3.6.0",
